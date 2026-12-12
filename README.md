@@ -13,6 +13,7 @@ app.py        Full desktop app        — the engine + complete GUI
 buddy.py      Compact chat widget     — narrow sidebar, always handy
 terminal.py   Terminal / CLI          — ASCII UI, works over SSH
 bubbles.py    Voice assistant         — speak, it answers out loud
+dock.py       Dock style assistant    — tyoe, it answers out
 tui.py        Text UI design system   — shared by terminal.py
 ```
 
