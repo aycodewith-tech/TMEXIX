@@ -21,8 +21,8 @@ tui.py        Text UI design system   — shared by terminal.py
 ## Installation
 
 ```bash
-git clone https://github.com/aycodewith-tech/TMEX.git
-cd TMEX
+git clone https://github.com/aycodewith-tech/TMEXIX.git
+cd TMEXIX
 
 python3 -m venv .venv
 source .venv/bin/activate
