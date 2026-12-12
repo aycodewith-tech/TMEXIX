@@ -1,4 +1,4 @@
-# TMEX
+# TMEXIX
 
 **AI automation for desktop and Termux** — one engine, four front-ends, and a
 pluggable speech layer.
