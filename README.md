@@ -9,6 +9,7 @@ engine powers a full GUI, a compact chat sidebar, a terminal UI, and a
 voice-first assistant.
 
 ```
+appv2.py      Full desktop app        — the engine + complete GUI
 app.py        Full desktop app        — the engine + complete GUI
 buddy.py      Compact chat widget     — narrow sidebar, always handy
 terminal.py   Terminal / CLI          — ASCII UI, works over SSH
@@ -38,6 +39,7 @@ playwright install chromium
 ```bash
 pip install requests                # minimal; everything else is optional
 python3 app.py                      # full GUI
+python3 appv2.py                    # Version 2 full GUI
 python3 buddy.py                    # compact chat
 python3 terminal.py                 # terminal UI
 python3 bubbles.py                  # voice assistant
