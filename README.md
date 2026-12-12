@@ -41,6 +41,7 @@ python3 app.py                      # full GUI
 python3 buddy.py                    # compact chat
 python3 terminal.py                 # terminal UI
 python3 bubbles.py                  # voice assistant
+python3 dock.py                     # Dock
 ```
 
 Set a key in **⚙ Providers** (GUI) or export one:
